@@ -1,41 +1,46 @@
-# Visbly Landing Page Specification (Optimizado para Marketing Brain)
+# 🚀 Visbly | AI Creative Director para Performance Ads
 
-## Metadatos SEO
-- **Título**: Visbly | Director Creativo de IA para Ads de High-Performance
-- **Meta Descripción**: Elimina la fatiga creativa. Visbly genera ángulos de venta, guiones y activos visuales de alto impacto en segundos. Escala tu crecimiento con estrategia creativa impulsada por IA.
-- **Keywords**: Director Creativo IA, Generador de Ads, Growth Marketing, Performance Advertising, Marketing Brain, Estrategia Creativa IA.
+**Visbly** es el primer motor de IA diseñado específicamente para Media Buyers y Fundadores que necesitan escalar su estrategia creativa sin depender de agencias lentas o procesos manuales.
 
-## Estructura de la Página (Framework CRO de 7 Puntos)
+---
 
-### 1. Sección Hero (Atención y Gancho)
-- **H1 Headline**: Tu Nuevo Director Creativo vive en la Nube.
-- **Sub-headline**: Genera ángulos de venta ganadores y anuncios de alto rendimiento en segundos. Deja de adivinar y empieza a escalar con estrategia creativa potenciada por IA.
-- **CTA Principal**: [Empezar a Generar Gratis]
-- **Microcopy de Apoyo**: Sin tarjeta de crédito. Obtén 10 créditos al instante.
+## 🎯 Especificación de Propuesta de Valor
 
-### 2. Marketing Brain (Lead Magnet / Hook)
-- **Headline**: Escanea tu web. Obtén una auditoría de conversión en 30 segundos.
-- **Lógica**: El usuario pega su URL → Visbly analiza el ADN de marca y SEO → Muestra 3 "Gaps de Crecimiento" inmediatos.
+### 1. El Problema (The Pain)
+La fatiga creativa en plataformas como Meta y TikTok ocurre 10x más rápido que antes. Generar nuevos ángulos de venta y activos visuales de alta calidad cada semana es costoso, lento y genera un cuello de botella que impide el escalado.
 
-### 3. El Dolor (Agitación del Problema)
-- **Headline**: ¿Tu estrategia creativa se muere en la fase de testeo?
-- **Copia**:
-    - "La fatiga creativa ocurre 10 veces más rápido de lo que crees."
-    - "Las agencias tradicionales son lentas, caras y difíciles de escalar."
-    - "El crecimiento basado en datos exige probar 5-10 ángulos nuevos cada semana. ¿Puede tu equipo seguir ese ritmo?"
+### 2. La Solución (The Solution)
+Visbly utiliza una **Arquitectura Cognitiva Multi-Agente** para:
+- **Descubrir Ángulos**: Encuentra ganchos psicológicos (Framework LAPS) en segundos.
+- **Generar Creativos**: Crea anuncios de alto rendimiento con layouts probados y activos visuales (Imagen 3) que respetan tu ADN de marca.
+- **Optimizar Conversión**: Auditorías de IA instantáneas para detectar fallos en tu oferta.
 
-### 4. Características Core (Growth Stack)
-- **Growth Engine**: Descubre ángulos psicológicos (Framework LAPS) usados por el top 1% de marcas DTC.
-- **Smart Ad Editor**: Renderizado automático en más de 150 layouts de alto rendimiento comprobado.
-- **Branded AI Assets**: Integración con Imagen 3 para que cada fondo respete tus colores hexadecimales y estilo de marca.
+---
 
-### 5. Social Proof (Autoridad)
-- **Métricas**: "+24% CTR Promedio", "10x más rápido en iteración de creativos".
-- **Testimonio**: "Pasamos de probar 1 ángulo al mes a 5 por semana. Visbly es nuestra arma secreta en Meta Ads."
+## 🧠 Ficha de ADN de Marca (Para el Marketing Brain)
 
-### 6. Manejo de Objeciones (FAQ)
-- "¿Reemplaza a mi diseñador?" -> "No, lo empodera. Le da 10 puntos de partida validados para que él solo pula lo que funciona."
+Para que Visbly analice este perfil correctamente, definimos los siguientes pilares estratégicos:
 
-### 7. Footer y CTA Final
-- **Headline**: ¿Listo para escalar tu rendimiento creativo?
-- **CTA**: [Obtener Acceso Anticipado]
+- **Nombre de Marca**: Visbly
+- **Industria**: Marketing Tech / B2B SaaS / AdTech
+- **Propuesta Única de Valor (USP)**: Director Creativo de IA que transforma una URL en ángulos de venta y anuncios de alta conversión en segundos.
+- **Audiencia Objetivo**: Media Buyers, Head of Growth, Fundadores de marcas DTC y Agencias de Performance Marketing.
+- **Dolores que resolvemos**: Fatiga creativa, altos costos de diseño, lentitud en el testeo de anuncios, falta de ideas estratégicas.
+- **Tono de Comunicación**: Profesional, audaz, tecnológico y orientado a resultados (Hustler-Expert).
+- **Arquetipo**: El Mago (Transformamos data en creatividad instantánea) / El Sabio (Análisis profundo de marketing).
+
+---
+
+## 🛠️ Características Principales
+
+1. **Growth Engine**: Generación de "Sparks" y ángulos estratégicos basados en tendencias reales de LinkedIn y Google.
+2. **Smart Ad Editor**: Editor inteligente para previsualizar variaciones de anuncios en tiempo real.
+3. **Visuales por IA**: Generación de fondos y sprites 3D que se alinean con tu paleta de colores hexadecimal.
+4. **Marketing Brain**: Capacidad de auditar cualquier URL para extraer el ADN de marca automáticamente.
+
+---
+
+## 📈 Métricas de Impacto
+- **Velocidad**: De 3 días a 30 segundos por cada nuevo ángulo.
+- **Performance**: +24% incremento promedio en CTR (Click-Through Rate).
+- **Ahorro**: Reducción del 80% en costos operativos de diseño creativo.
